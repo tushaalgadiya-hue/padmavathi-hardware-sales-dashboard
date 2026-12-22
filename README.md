@@ -7,6 +7,16 @@ The shop is an Asian Paints dealer. It also sells waterproofing products (Dr. Fi
 
 ![Dashboard screenshot](dashboard_screenshot.png)
 
+## Why I did this
+
+This was a personal project, not part of a job or a course. I did it in my free time while I was learning Tableau.
+I wanted to use what I was learning on something real and useful, and my father's shop was the obvious choice.
+I looked at how the shop sells across the year, which products and customers matter most, and when sales go up
+and down. Then I talked through what I found with my father. It helped both of us understand our own business better.
+
+I first built the dashboard in Tableau. This repository has a web version, so anyone can open it in a browser
+without installing anything.
+
 ## What the dashboard shows
 
 - Total sales, number of bills, average bill and margin for any month range
@@ -30,6 +40,15 @@ Each chart also has a **Table** button that shows the numbers behind it.
 - **Saturday** is the busiest day. Sunday is the quietest.
 - **Tractor Emulsion** sells the most litres. But Premium and Royale earn more per litre, so Apcolite Premium brings in slightly more money.
 - Waterproofing sells best from February to May, before the rains. Exterior paint drops sharply in June and July.
+
+## What this means for the shop
+
+- **Stock up before October.** Navratri, Dasara and Diwali bring the biggest month of the year. Paint, primer and putty should be in stock by early September.
+- **Order waterproofing before the rains.** Dr. Fixit and Roff sell best from February to May, so stock should be ready by February.
+- **Keep June and July light.** These are the slowest months, especially for exterior paint, so this is the time to clear old stock rather than order more.
+- **Saturday needs the most hands.** It is the busiest day of the week. Sunday is the quietest.
+- **Suggest the next paint up.** Tractor sells the most litres, but Premium and Royale bring in more money per litre. Showing walk-in customers the next level up can raise the bill without extra footfall.
+- **Hardware keeps customers coming.** It brings in almost as much as interior paint, from many small bills. Keeping popular items like tower bolts, hinges and curtain brackets always in stock matters.
 
 ## How the data was made
 
