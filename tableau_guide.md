@@ -5,7 +5,7 @@ These steps rebuild the same dashboard in Tableau Public (free). It takes about 
 ## 1. Connect the data
 
 1. Install Tableau Public from https://public.tableau.com and sign in.
-2. **Connect → Microsoft Excel →** `data/Padmavathi_Hardware_Sales_2025.xlsx`.
+2. **Connect → Microsoft Excel →** `Padmavathi_Hardware_Sales_2025.xlsx`.
 3. Drag the **Sales** sheet onto the canvas. (It already has product, category and price columns, so no join is needed.)
 4. Check the data types: `Bill_Date` = Date, `Quantity`, `Unit_Price`, `Line_Amount`, `Margin_Amount` = Number.
 

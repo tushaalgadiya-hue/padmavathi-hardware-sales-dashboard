@@ -5,7 +5,7 @@ The shop is an Asian Paints dealer. It also sells waterproofing products (Dr. Fi
 
 **Live dashboard:** https://tushaalgadiya-hue.github.io/padmavathi-hardware-sales-dashboard/
 
-![Dashboard screenshot](docs/dashboard_screenshot.png)
+![Dashboard screenshot](dashboard_screenshot.png)
 
 ## What the dashboard shows
 
@@ -41,51 +41,46 @@ The shop does not keep digital sales records, so I built the dataset in three st
 2. **Prices.** I used my father's prices where he gave them (for example Tractor Emulsion, brushes, putty blades,
    thinners, POP). For the rest I used published MRPs from the Asian Paints website and other online listings.
    The `Price_Source` column says where each price came from.
-3. **Simulated bills.** I wrote a Python script (`scripts/generate_dataset.py`) that creates bill-by-bill sales
+3. **Simulated bills.** I wrote a Python script (`generate_dataset.py`) that creates bill-by-bill sales
    for 2025 from the questionnaire answers: the customer mix, payment mix, seasonal pattern and yearly total.
    It uses a fixed random seed, so it gives the same data every time.
 
 So the dataset shows the shop's real pattern and scale, but the individual bills are **simulated**.
 They are not copied from the shop's billing records.
 
-## Folder structure
+## Files
 
-```
-padmavathi-hardware-sales-dashboard/
-├── index.html                  ← the dashboard (opens in any browser, no install needed)
-├── data/
-│   ├── Padmavathi_Hardware_Sales_2025.xlsx   ← full dataset: questionnaire, assumptions, products, sales, summary
-│   ├── sales_2025.csv          ← one row per bill line (25,736 rows)
-│   └── products.csv            ← product list with prices and margins (136 products)
-├── scripts/
-│   ├── generate_dataset.py     ← creates the 2025 bills from the owner's answers
-│   ├── build_workbook.py       ← writes the Excel file
-│   ├── build_dashboard.py      ← writes index.html and the CSV files
-│   └── dashboard_template.html ← dashboard layout and chart code
-├── docs/
-│   ├── dashboard_screenshot.png
-│   └── tableau_guide.md        ← steps to build the same dashboard in Tableau Public
-├── requirements.txt
-└── .gitignore
-```
+| File | What it is |
+|---|---|
+| `index.html` | The dashboard. Opens in any browser, no install needed |
+| `Padmavathi_Hardware_Sales_2025.xlsx` | Full dataset: owner questionnaire, assumptions, products, sales, summary |
+| `sales_2025.csv` | One row per bill line (25,736 rows) |
+| `products.csv` | Product list with prices and margins (136 products) |
+| `generate_dataset.py` | Creates the 2025 bills from the owner's answers |
+| `build_workbook.py` | Writes the Excel file |
+| `build_dashboard.py` | Writes `index.html` and the CSV files |
+| `dashboard_template.html` | Dashboard layout and chart code |
+| `dashboard_screenshot.png` | Screenshot used in this README |
+| `tableau_guide.md` | Steps to build the same dashboard in Tableau Public |
+| `requirements.txt` | Python package needed (openpyxl) |
 
 ## How to rebuild everything
 
 ```bash
 pip install -r requirements.txt
-python scripts/build_workbook.py data/Padmavathi_Hardware_Sales_2025.xlsx
-python scripts/build_dashboard.py
+python build_workbook.py Padmavathi_Hardware_Sales_2025.xlsx
+python build_dashboard.py
 ```
 
 To change an assumption (for example the busy months or the customer mix), edit the numbers in the
-`ASSUMPTIONS` section of `scripts/generate_dataset.py` and run the two commands again.
+`ASSUMPTIONS` section of `generate_dataset.py` and run the two commands again.
 
 ## Tools used
 
 - **Python** (openpyxl, csv) for the dataset and Excel file
 - **HTML, CSS and JavaScript** (no libraries) for the dashboard
 - **Excel** for checking the data (the `Summary` sheet uses live formulas)
-- **Tableau Public** version: see `docs/tableau_guide.md`
+- **Tableau Public** version: see `tableau_guide.md`
 
 ## Author
 
