@@ -1,0 +1,137 @@
+Product_ID,Brand,Category,Sub_Category,Tier,Product_Name,Pack_Size,Unit,Pack_Label,MRP,Selling_Price,Margin_Pct,Price_Source
+IE001,Asian Paints,Interior Emulsion,Economy,Economy,Tractor Emulsion,1,L,1 L,258,220,0.033,Owner (questionnaire)
+IE002,Asian Paints,Interior Emulsion,Economy,Economy,Tractor Emulsion,4,L,4 L,953,780,0.033,Owner (questionnaire)
+IE003,Asian Paints,Interior Emulsion,Economy,Economy,Tractor Emulsion,10,L,10 L,2230,1800,0.033,Owner (questionnaire)
+IE004,Asian Paints,Interior Emulsion,Economy,Economy,Tractor Emulsion,20,L,20 L,4180,2650,0.033,Owner (questionnaire)
+IE005,Asian Paints,Interior Emulsion,Premium,Premium,Apcolite Premium Emulsion,1,L,1 L,489,380,0.032,Owner (questionnaire)
+IE006,Asian Paints,Interior Emulsion,Premium,Premium,Apcolite Premium Emulsion,4,L,4 L,1885,1565,0.032,Asian Paints MRP (asianpaints.com) x store discount
+IE007,Asian Paints,Interior Emulsion,Premium,Premium,Apcolite Premium Emulsion,10,L,10 L,4550,3775,0.032,Asian Paints MRP (asianpaints.com) x store discount
+IE008,Asian Paints,Interior Emulsion,Premium,Premium,Apcolite Premium Emulsion,20,L,20 L,8750,7260,0.032,Asian Paints MRP (asianpaints.com) x store discount
+IE009,Asian Paints,Interior Emulsion,Luxury,Luxury,Royale Luxury Emulsion,1,L,1 L,810,670,0.037,Asian Paints MRP (asianpaints.com) x store discount
+IE010,Asian Paints,Interior Emulsion,Luxury,Luxury,Royale Luxury Emulsion,4,L,4 L,3170,2630,0.037,Asian Paints MRP (asianpaints.com) x store discount
+IE011,Asian Paints,Interior Emulsion,Luxury,Luxury,Royale Luxury Emulsion,10,L,10 L,7750,6430,0.037,Asian Paints MRP (asianpaints.com) x store discount
+IE012,Asian Paints,Interior Emulsion,Luxury,Luxury,Royale Luxury Emulsion,20,L,20 L,15210,12625,0.037,Asian Paints MRP (asianpaints.com) x store discount
+IE013,Asian Paints,Interior Emulsion,Luxury,Luxury,Royale Matt,1,L,1 L,889,740,0.031,Published retail price (aapkapainter.com / nobroker.in) x store discount
+IE014,Asian Paints,Interior Emulsion,Luxury,Luxury,Royale Matt,4,L,4 L,3480,2890,0.031,Published retail price (aapkapainter.com / nobroker.in) x store discount
+IE015,Asian Paints,Interior Emulsion,Luxury,Luxury,Royale Matt,10,L,10 L,8530,7080,0.031,Published retail price (aapkapainter.com / nobroker.in) x store discount
+IE016,Asian Paints,Interior Emulsion,Luxury,Luxury,Royale Matt,20,L,20 L,16730,13885,0.031,Published retail price (aapkapainter.com / nobroker.in) x store discount
+IE017,Asian Paints,Interior Emulsion,Luxury,Luxury,Royale Shyne,1,L,1 L,471,390,0.035,Published retail price (aapkapainter.com / nobroker.in) x store discount
+IE018,Asian Paints,Interior Emulsion,Luxury,Luxury,Royale Shyne,4,L,4 L,1843,1530,0.035,Published retail price (aapkapainter.com / nobroker.in) x store discount
+IE019,Asian Paints,Interior Emulsion,Luxury,Luxury,Royale Shyne,10,L,10 L,4562,3785,0.035,Published retail price (aapkapainter.com / nobroker.in) x store discount
+IE020,Asian Paints,Interior Emulsion,Luxury,Luxury,Royale Shyne,20,L,20 L,8996,7465,0.035,Published retail price (aapkapainter.com / nobroker.in) x store discount
+EE001,Asian Paints,Exterior Emulsion,Economy,Economy,Ace Exterior Emulsion,1,L,1 L,301,250,0.034,Published retail price (aapkapainter.com / nobroker.in) x store discount
+EE002,Asian Paints,Exterior Emulsion,Economy,Economy,Ace Exterior Emulsion,4,L,4 L,1170,970,0.034,Published retail price (aapkapainter.com / nobroker.in) x store discount
+EE003,Asian Paints,Exterior Emulsion,Economy,Economy,Ace Exterior Emulsion,10,L,10 L,2560,2125,0.034,Published retail price (aapkapainter.com / nobroker.in) x store discount
+EE004,Asian Paints,Exterior Emulsion,Economy,Economy,Ace Exterior Emulsion,20,L,20 L,5030,4175,0.034,Published retail price (aapkapainter.com / nobroker.in) x store discount
+EE005,Asian Paints,Exterior Emulsion,Premium,Premium,Apex Weatherproof Emulsion,1,L,1 L,494,410,0.031,Published retail price (aapkapainter.com / nobroker.in) x store discount
+EE006,Asian Paints,Exterior Emulsion,Premium,Premium,Apex Weatherproof Emulsion,4,L,4 L,1895,1575,0.031,Published retail price (aapkapainter.com / nobroker.in) x store discount
+EE007,Asian Paints,Exterior Emulsion,Premium,Premium,Apex Weatherproof Emulsion,10,L,10 L,4650,3860,0.031,Published retail price (aapkapainter.com / nobroker.in) x store discount
+EE008,Asian Paints,Exterior Emulsion,Premium,Premium,Apex Weatherproof Emulsion,20,L,20 L,8510,7065,0.031,Published retail price (aapkapainter.com / nobroker.in) x store discount
+EE009,Asian Paints,Exterior Emulsion,Premium,Premium,Apex Shyne,1,L,1 L,560,465,0.035,Estimated: scaled from another pack size of same product
+EE010,Asian Paints,Exterior Emulsion,Premium,Premium,Apex Shyne,4,L,4 L,2150,1785,0.035,Estimated: scaled from another pack size of same product
+EE011,Asian Paints,Exterior Emulsion,Premium,Premium,Apex Shyne,10,L,10 L,5250,4360,0.035,Estimated: scaled from another pack size of same product
+EE012,Asian Paints,Exterior Emulsion,Premium,Premium,Apex Shyne,20,L,20 L,10200,8465,0.035,Estimated: scaled from another pack size of same product
+EE013,Asian Paints,Exterior Emulsion,Luxury,Luxury,Apex Ultima,1,L,1 L,700,580,0.03,Asian Paints MRP (asianpaints.com) x store discount
+EE014,Asian Paints,Exterior Emulsion,Luxury,Luxury,Apex Ultima,4,L,4 L,2735,2270,0.03,Asian Paints MRP (asianpaints.com) x store discount
+EE015,Asian Paints,Exterior Emulsion,Luxury,Luxury,Apex Ultima,10,L,10 L,6590,5470,0.03,Asian Paints MRP (asianpaints.com) x store discount
+EE016,Asian Paints,Exterior Emulsion,Luxury,Luxury,Apex Ultima,20,L,20 L,12710,10550,0.03,Asian Paints MRP (asianpaints.com) x store discount
+EE017,Asian Paints,Exterior Emulsion,Damp Proof,Luxury,SmartCare Damp Proof,1,L,1 L,468,390,0.034,Published retail price (aapkapainter.com / nobroker.in) x store discount
+EE018,Asian Paints,Exterior Emulsion,Damp Proof,Luxury,SmartCare Damp Proof,4,L,4 L,1790,1485,0.034,Published retail price (aapkapainter.com / nobroker.in) x store discount
+EE019,Asian Paints,Exterior Emulsion,Damp Proof,Luxury,SmartCare Damp Proof,10,L,10 L,4250,3530,0.034,Published retail price (aapkapainter.com / nobroker.in) x store discount
+EE020,Asian Paints,Exterior Emulsion,Damp Proof,Luxury,SmartCare Damp Proof,20,L,20 L,7798,6470,0.034,Published retail price (aapkapainter.com / nobroker.in) x store discount
+PR001,Asian Paints,Primer,Interior Primer,,TruCare Interior Wall Primer (WT),1,L,1 L,140,115,0.031,Published retail price (aapkapainter.com / nobroker.in) x store discount
+PR002,Asian Paints,Primer,Interior Primer,,TruCare Interior Wall Primer (WT),4,L,4 L,500,415,0.031,Published retail price (aapkapainter.com / nobroker.in) x store discount
+PR003,Asian Paints,Primer,Interior Primer,,TruCare Interior Wall Primer (WT),10,L,10 L,1120,930,0.031,Published retail price (aapkapainter.com / nobroker.in) x store discount
+PR004,Asian Paints,Primer,Interior Primer,,TruCare Interior Wall Primer (WT),20,L,20 L,2104,1745,0.031,Published retail price (aapkapainter.com / nobroker.in) x store discount
+PR005,Asian Paints,Primer,Exterior Primer,,TruCare Exterior Wall Primer,1,L,1 L,170,140,0.031,Published retail price (aapkapainter.com / nobroker.in) x store discount
+PR006,Asian Paints,Primer,Exterior Primer,,TruCare Exterior Wall Primer,4,L,4 L,610,505,0.031,Published retail price (aapkapainter.com / nobroker.in) x store discount
+PR007,Asian Paints,Primer,Exterior Primer,,TruCare Exterior Wall Primer,10,L,10 L,1360,1130,0.031,Published retail price (aapkapainter.com / nobroker.in) x store discount
+PR008,Asian Paints,Primer,Exterior Primer,,TruCare Exterior Wall Primer,20,L,20 L,2574,2135,0.031,Published retail price (aapkapainter.com / nobroker.in) x store discount
+EN001,Asian Paints,Enamel,Gloss Enamel,,Apcolite Premium Gloss Enamel,1,L,1 L,412,340,0.034,Asian Paints MRP (asianpaints.com) x store discount
+EN002,Asian Paints,Enamel,Gloss Enamel,,Apcolite Premium Gloss Enamel,4,L,4 L,1590,1320,0.034,Asian Paints MRP (asianpaints.com) x store discount
+EN003,Asian Paints,Enamel,Satin Enamel,,Apcolite Premium Satin Enamel,1,L,1 L,497,415,0.038,Asian Paints MRP (asianpaints.com) x store discount
+EN004,Asian Paints,Enamel,Satin Enamel,,Apcolite Premium Satin Enamel,4,L,4 L,1920,1595,0.038,Asian Paints MRP (asianpaints.com) x store discount
+PT001,Asian Paints,Putty,Wall Putty Bag,,TruCare Wall Putty (Bag),5,kg,5 kg,230,190,0.031,Estimated: scaled from another pack size of same product
+PT002,Asian Paints,Putty,Wall Putty Bag,,TruCare Wall Putty (Bag),10,kg,10 kg,440,365,0.031,Estimated: scaled from another pack size of same product
+PT003,Asian Paints,Putty,Wall Putty Bag,,TruCare Wall Putty (Bag),20,kg,20 kg,840,695,0.031,Estimated: scaled from another pack size of same product
+PT004,Asian Paints,Putty,Wall Putty Bag,,TruCare Wall Putty (Bag),30,kg,30 kg,1200,995,0.031,Estimated: scaled from another pack size of same product
+PT005,Asian Paints,Putty,Acrylic Putty,,Acrylic Wall Putty (Bucket),1,kg,1 kg,110,90,0.032,Estimated: scaled from another pack size of same product
+PT006,Asian Paints,Putty,Acrylic Putty,,Acrylic Wall Putty (Bucket),5,kg,5 kg,460,380,0.032,Estimated: scaled from another pack size of same product
+PT007,Asian Paints,Putty,Acrylic Putty,,Acrylic Wall Putty (Bucket),10,kg,10 kg,880,730,0.032,Estimated: scaled from another pack size of same product
+PT008,Asian Paints,Putty,Acrylic Putty,,Acrylic Wall Putty (Bucket),20,kg,20 kg,1450,1205,0.032,Estimated: scaled from another pack size of same product
+DS001,Asian Paints,Distemper,Acrylic Distemper,,Tractor Uno Acrylic Distemper,1,kg,1 kg,95,80,0.036,Published retail price (aapkapainter.com / nobroker.in) x store discount
+DS002,Asian Paints,Distemper,Acrylic Distemper,,Tractor Uno Acrylic Distemper,10,kg,10 kg,820,680,0.036,Published retail price (aapkapainter.com / nobroker.in) x store discount
+DS003,Asian Paints,Distemper,Acrylic Distemper,,Tractor Uno Acrylic Distemper,20,kg,20 kg,1580,1310,0.036,Published retail price (aapkapainter.com / nobroker.in) x store discount
+DS004,Asian Paints,Distemper,Synthetic Distemper,,Tractor Synthetic Distemper,1,kg,1 kg,82,70,0.039,Published retail price (aapkapainter.com / nobroker.in) x store discount
+DS005,Asian Paints,Distemper,Synthetic Distemper,,Tractor Synthetic Distemper,10,kg,10 kg,700,580,0.039,Published retail price (aapkapainter.com / nobroker.in) x store discount
+DS006,Asian Paints,Distemper,Synthetic Distemper,,Tractor Synthetic Distemper,20,kg,20 kg,1344,1115,0.039,Published retail price (aapkapainter.com / nobroker.in) x store discount
+WP001,Dr. Fixit,Waterproofing,Integral Waterproofing,,Dr. Fixit Pidiproof LW+,1,L,1 L,260,220,0.036,Estimated: scaled from another pack size of same product
+WP002,Dr. Fixit,Waterproofing,Integral Waterproofing,,Dr. Fixit Pidiproof LW+,5,L,5 L,1100,935,0.036,Estimated: scaled from another pack size of same product
+WP003,Dr. Fixit,Waterproofing,Integral Waterproofing,,Dr. Fixit Pidiproof LW+,20,L,20 L,4200,3570,0.036,Estimated: scaled from another pack size of same product
+WP004,Dr. Fixit,Waterproofing,Wall Coating,,Dr. Fixit Raincoat Classic,4,L,4 L,1900,1615,0.034,Estimated: scaled from another pack size of same product
+WP005,Dr. Fixit,Waterproofing,Wall Coating,,Dr. Fixit Raincoat Classic,10,L,10 L,4450,3780,0.034,Estimated: scaled from another pack size of same product
+WP006,Dr. Fixit,Waterproofing,Wall Coating,,Dr. Fixit Raincoat Classic,20,L,20 L,8600,7310,0.034,Estimated: scaled from another pack size of same product
+WP007,Dr. Fixit,Waterproofing,Bonding Agent,,Dr. Fixit Pidicrete URP,1,kg,1 kg,330,280,0.04,Estimated: scaled from another pack size of same product
+WP008,Dr. Fixit,Waterproofing,Bonding Agent,,Dr. Fixit Pidicrete URP,5,kg,5 kg,1350,1150,0.04,Estimated: scaled from another pack size of same product
+WP009,Roff (Pidilite),Waterproofing,Waterproof Cement,,Roff Waterproof Cement,20,kg,20 kg,495,495,0.03,"Published retail price (Flipkart / IndiaMART / TradeIndia), to confirm with owner"
+WP010,Roff (Pidilite),Waterproofing,Polymer Additive,,Roff Liquid (Tile Mate Additive),1,L,1 L,135,135,0.039,"Published retail price (Flipkart / IndiaMART / TradeIndia), to confirm with owner"
+TC001,Roff (Pidilite),Tile Care,Tile Grout,,Roff Rainbow Tile Mate Grout,1,kg,1 kg,150,150,0.033,"Published retail price (Flipkart / IndiaMART / TradeIndia), to confirm with owner"
+TC002,Roff (Pidilite),Tile Care,Tile Cleaner,,Roff Tile Cleaner (Acid),1,L,1 L,210,210,0.031,"Published retail price (Flipkart / IndiaMART / TradeIndia), to confirm with owner"
+HW001,Assorted,Hardware,Door & Window Fittings,,Tower Bolt 4 inch Powder Coated,1,pc,1 pc,35,35,0.021,Typical Bengaluru retail price (to confirm with owner)
+HW002,Assorted,Hardware,Door & Window Fittings,,Tower Bolt 6 inch Powder Coated,1,pc,1 pc,45,45,0.023,Typical Bengaluru retail price (to confirm with owner)
+HW003,Assorted,Hardware,Door & Window Fittings,,Tower Bolt 8 inch Powder Coated,1,pc,1 pc,60,60,0.028,Typical Bengaluru retail price (to confirm with owner)
+HW004,Assorted,Hardware,Door & Window Fittings,,Tower Bolt 4 inch Aluminium,1,pc,1 pc,80,80,0.022,Typical Bengaluru retail price (to confirm with owner)
+HW005,Assorted,Hardware,Door & Window Fittings,,Tower Bolt 6 inch Aluminium,1,pc,1 pc,120,120,0.026,Typical Bengaluru retail price (to confirm with owner)
+HW006,Assorted,Hardware,Door & Window Fittings,,Tower Bolt 8 inch Aluminium,1,pc,1 pc,160,160,0.026,Typical Bengaluru retail price (to confirm with owner)
+HW007,Assorted,Hardware,Door & Window Fittings,,Tower Bolt 4 inch Brass,1,pc,1 pc,250,250,0.024,Typical Bengaluru retail price (to confirm with owner)
+HW008,Assorted,Hardware,Door & Window Fittings,,Tower Bolt 6 inch Brass,1,pc,1 pc,350,350,0.025,Typical Bengaluru retail price (to confirm with owner)
+HW009,Assorted,Hardware,Door & Window Fittings,,Tower Bolt 8 inch Brass,1,pc,1 pc,450,450,0.021,Typical Bengaluru retail price (to confirm with owner)
+HW010,Assorted,Hardware,Curtain Fittings,,Curtain Bracket (pair),1,pc,1 pair,80,80,0.021,Typical Bengaluru retail price (to confirm with owner)
+HW011,Assorted,Hardware,Curtain Fittings,,Curtain Rod SS 4 ft,1,pc,1 pc,300,300,0.022,Typical Bengaluru retail price (to confirm with owner)
+HW012,Assorted,Hardware,Curtain Fittings,,Curtain Rod SS 6 ft,1,pc,1 pc,450,450,0.027,Typical Bengaluru retail price (to confirm with owner)
+HW013,Assorted,Hardware,Door & Window Fittings,,Door Handle 6 inch Aluminium,1,pc,1 pc,120,120,0.024,Typical Bengaluru retail price (to confirm with owner)
+HW014,Assorted,Hardware,Door & Window Fittings,,Door Handle 8 inch Aluminium,1,pc,1 pc,160,160,0.023,Typical Bengaluru retail price (to confirm with owner)
+HW015,Assorted,Hardware,Door & Window Fittings,,Door Handle 6 inch Brass,1,pc,1 pc,350,350,0.026,Typical Bengaluru retail price (to confirm with owner)
+HW016,Assorted,Hardware,Door & Window Fittings,,Door Handle 8 inch Brass,1,pc,1 pc,450,450,0.025,Typical Bengaluru retail price (to confirm with owner)
+HW017,Assorted,Hardware,Door & Window Fittings,,Hinges 3 inch Aluminium (pair),1,pc,1 pair,50,50,0.023,Typical Bengaluru retail price (to confirm with owner)
+HW018,Assorted,Hardware,Door & Window Fittings,,Hinges 4 inch Aluminium (pair),1,pc,1 pair,70,70,0.028,Typical Bengaluru retail price (to confirm with owner)
+HW019,Assorted,Hardware,Door & Window Fittings,,Hinges 5 inch Aluminium (pair),1,pc,1 pair,100,100,0.027,Typical Bengaluru retail price (to confirm with owner)
+HW020,Assorted,Hardware,Door & Window Fittings,,Hinges 3 inch Brass (pair),1,pc,1 pair,180,180,0.022,Typical Bengaluru retail price (to confirm with owner)
+HW021,Assorted,Hardware,Door & Window Fittings,,Hinges 4 inch Brass (pair),1,pc,1 pair,250,250,0.026,Typical Bengaluru retail price (to confirm with owner)
+HW022,Assorted,Hardware,Door & Window Fittings,,Hinges 5 inch Brass (pair),1,pc,1 pair,350,350,0.025,Typical Bengaluru retail price (to confirm with owner)
+HW023,Godrej,Hardware,Locks,,Godrej Padlock 20 mm,1,pc,1 pc,200,200,0.029,Godrej MRP from online listings (Moglix / McCoy Mart); shop sells at MRP
+HW024,Godrej,Hardware,Locks,,Godrej Padlock 50 mm,1,pc,1 pc,550,550,0.027,Godrej MRP from online listings (Moglix / McCoy Mart); shop sells at MRP
+HW025,Godrej,Hardware,Locks,,Godrej Padlock 75 mm,1,pc,1 pc,850,850,0.023,Typical Bengaluru retail price (to confirm with owner)
+HW026,Godrej,Hardware,Locks,,Godrej Padlock 125 mm,1,pc,1 pc,1300,1300,0.03,Typical Bengaluru retail price (to confirm with owner)
+HW027,Godrej,Hardware,Locks,,Godrej Lever Mortise Door Lock,1,pc,1 pc,610,610,0.021,Godrej MRP from online listings (Moglix / McCoy Mart); shop sells at MRP
+HW028,Godrej,Hardware,Locks,,Godrej Mortise Door Lock 240 mm Brass,1,pc,1 pc,1440,1440,0.024,Godrej MRP from online listings (Moglix / McCoy Mart); shop sells at MRP
+HW029,Pidilite,Hardware,Adhesives,,M-Seal Small,1,pc,1 pc,10,10,0.028,Owner (questionnaire)
+HW030,Pidilite,Hardware,Adhesives,,M-Seal White,1,pc,1 pc,20,20,0.022,Owner (questionnaire)
+HW031,Pidilite,Hardware,Adhesives,,M-Seal Big,1,pc,1 pc,30,30,0.025,Owner (questionnaire)
+HW032,Pidilite,Hardware,Adhesives,,Fevicol SH 1 kg,1,pc,1 kg,330,330,0.02,Typical Bengaluru retail price (to confirm with owner)
+HW033,Birla White,Hardware,Building Material,,Birla White Putty 1 kg,1,pc,1 kg,50,50,0.027,Owner (questionnaire)
+HW034,Birla White,Hardware,Building Material,,White Cement 1 kg,1,pc,1 kg,45,45,0.028,Owner (questionnaire)
+HW035,Assorted,Hardware,Building Material,,POP 1 kg,1,pc,1 kg,30,30,0.026,Owner (questionnaire)
+HW036,Assorted,Hardware,Building Material,,POP 3 kg,1,pc,3 kg,90,90,0.029,Owner (questionnaire)
+HW037,Assorted,Hardware,Fasteners,,Wood Screws (pack of 50),1,pc,1 pack,60,60,0.023,Typical Bengaluru retail price (to confirm with owner)
+HW038,Assorted,Hardware,Fasteners,,Wall Plugs (pack of 100),1,pc,1 pack,50,50,0.027,Typical Bengaluru retail price (to confirm with owner)
+HW039,Assorted,Hardware,Painting Tools,,Paint Brush 1 inch,1,pc,1 pc,30,30,0.026,Owner (questionnaire)
+HW040,Assorted,Hardware,Painting Tools,,Paint Brush 2 inch,1,pc,1 pc,50,50,0.026,Owner (questionnaire)
+HW041,Assorted,Hardware,Painting Tools,,Paint Brush 3 inch,1,pc,1 pc,75,75,0.025,Owner (questionnaire)
+HW042,Assorted,Hardware,Painting Tools,,Paint Brush 4 inch,1,pc,1 pc,100,100,0.028,Owner (questionnaire)
+HW043,Assorted,Hardware,Painting Tools,,Paint Brush 4 inch Premium,1,pc,1 pc,200,200,0.029,Owner (questionnaire)
+HW044,Asian Paints,Hardware,Painting Tools,,Paint Roller 9 inch,1,pc,1 pc,280,280,0.025,Typical Bengaluru retail price (to confirm with owner)
+HW045,Assorted,Hardware,Painting Tools,,Putty Blade 1 inch,1,pc,1 pc,10,10,0.027,Owner (questionnaire)
+HW046,Assorted,Hardware,Painting Tools,,Putty Blade 2 inch,1,pc,1 pc,15,15,0.021,Owner (questionnaire)
+HW047,Assorted,Hardware,Painting Tools,,Putty Blade 3 inch,1,pc,1 pc,20,20,0.027,Owner (questionnaire)
+HW048,Assorted,Hardware,Painting Tools,,Putty Blade 4 inch,1,pc,1 pc,30,30,0.026,Owner (questionnaire)
+HW049,Assorted,Hardware,Painting Tools,,Putty Blade 6 inch,1,pc,1 pc,35,35,0.03,Owner (questionnaire)
+HW050,Assorted,Hardware,Painting Tools,,Putty Blade 8 inch,1,pc,1 pc,40,40,0.028,Owner (questionnaire)
+HW051,Assorted,Hardware,Painting Tools,,Sandpaper Red (sheet),1,pc,1 sheet,10,10,0.023,Owner (questionnaire)
+HW052,Assorted,Hardware,Painting Tools,,Sandpaper Black (sheet),1,pc,1 sheet,20,20,0.024,Owner (questionnaire)
+HW053,Assorted,Hardware,Painting Tools,,Masking Tape,1,pc,1 roll,45,45,0.027,Owner (questionnaire)
+HW054,Assorted,Hardware,Painting Tools,,Cleaning Cloth,1,pc,1 pc,50,50,0.02,Owner (questionnaire)
+HW055,Assorted,Hardware,Painting Tools,,Enamel Thinner 0.5 L,1,pc,0.5 L,70,70,0.025,Owner (questionnaire)
+HW056,Assorted,Hardware,Painting Tools,,Enamel Thinner 1 L,1,pc,1 L,130,130,0.022,Owner (questionnaire)
+HW057,Assorted,Hardware,Painting Tools,,NC Thinner 0.5 L,1,pc,0.5 L,130,130,0.021,Owner (questionnaire)
+HW058,Assorted,Hardware,Painting Tools,,NC Thinner 1 L,1,pc,1 L,250,250,0.021,Owner (questionnaire)
